@@ -199,7 +199,7 @@
 }
 </style>
 <!-- jsonld-pass-2026-06-06 -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"AutomateX Ltd","alternateName":"AutomateX Advisory","url":"https://automatex.uk/","logo":"https://automatex.uk/brand_assets/automatex-wordmark.png","description":"UK rail-focused AI automation provider. We build production AI for Tier 1 contractors, consultancies, and Network Rail teams.","founder":{"@type":"Person","name":"Bill Guo"},"email":"bill.guo@automatex.uk","address":{"@type":"PostalAddress","streetAddress":"71-75 Shelton Street, Covent Garden","addressLocality":"London","postalCode":"WC2H 9JQ","addressCountry":"GB"},"vatID":"GB514079209","taxID":"16855291","sameAs":["https://www.linkedin.com/company/automatex-advisory/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"AutomateX Ltd","alternateName":"AutomateX Advisory","url":"https://automatex.uk/","logo":"https://automatex.uk/brand_assets/automatex-wordmark.png","description":"UK rail-focused AI automation provider. We build production AI for Tier 1 contractors, consultancies, and Network Rail teams.","founder":{"@type":"Person","name":"Bill Guo"},"email":"hello@automatex.uk","address":{"@type":"PostalAddress","streetAddress":"71-75 Shelton Street, Covent Garden","addressLocality":"London","postalCode":"WC2H 9JQ","addressCountry":"GB"},"vatID":"GB514079209","taxID":"16855291","sameAs":["https://www.linkedin.com/company/automatex-advisory/"]}</script>
 <style id="focus-visible-pass-2026-06-06">
 /* Accessibility: keyboard focus indicator (works whether the page uses canon
    tokens or has its own --orange definition). */
@@ -892,7 +892,7 @@ function giftJoin(e){
   fetch('https://n8n.automatex.uk/webhook/pace-waitlist', { method: 'POST', headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ email: email, source: 'Event recap ICE London 2026-09-17', timestamp: new Date().toISOString() }) })
   .then(function(r){ if (!r.ok) throw new Error('http ' + r.status); input.value = ''; btn.style.display = 'none'; input.style.display = 'none'; ok.style.display = 'inline-block'; })
-  .catch(function(){ btn.disabled = false; btn.textContent = label; alert('Something went wrong. Please try again, or email bill.guo@automatex.uk.'); });
+  .catch(function(){ btn.disabled = false; btn.textContent = label; alert('Something went wrong. Please try again, or email hello@automatex.uk.'); });
   return false;
 }
 </script>
@@ -900,7 +900,7 @@ function giftJoin(e){
 <footer class="gift-foot">
   <div class="container">
     <a href="index.html" class="gift-foot-brand" aria-label="AutomateX home"><img src="brand_assets/automatex-wordmark-dark-trim.png" alt="AutomateX"></a>
-    <p>&copy; 2026 AutomateX Ltd &middot; <a href="mailto:bill.guo@automatex.uk">bill.guo@automatex.uk</a> &middot; <a href="privacy.html">Privacy notice</a> &middot; <a href="insights.html">More insights</a></p>
+    <p>&copy; 2026 AutomateX Ltd &middot; <a href="mailto:hello@automatex.uk">hello@automatex.uk</a> &middot; <a href="privacy.html">Privacy notice</a> &middot; <a href="insights.html">More insights</a></p>
   </div>
 </footer>
 </body>
