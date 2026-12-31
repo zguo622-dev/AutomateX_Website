@@ -979,6 +979,7 @@
 
   .pace-waitlist input {
     flex: 1;
+    min-width: 0;
     padding: 0.75rem 1.125rem;
     border-radius: 8px;
     border: 1px solid rgba(255,255,255,0.15);
@@ -1183,6 +1184,13 @@
     justify-content: center;
   }
   .waitlist-assessment-cta { white-space: nowrap; }
+
+  /* Phones: stack the email field and button so both stay inside the panel. */
+  @media (max-width: 600px) {
+    .pace-waitlist { flex-direction: column; width: 100%; }
+    .pace-waitlist input { flex: none; }
+    .pace-waitlist .btn { justify-content: center; }
+  }
 
   .magnetize-particle {
     position: absolute;
@@ -2210,7 +2218,7 @@
   /* ========== RESPONSIVE ========== */
   @media (max-width: 768px) {
     .services-grid { grid-template-columns: 1fr; }
-    .pace-grid { grid-template-columns: 1fr; }
+    .pace-grid { grid-template-columns: minmax(0, 1fr); }
     .scorecard-hero { grid-template-columns: 1fr; }
     .scorecard-pillars { grid-template-columns: 1fr; }
     .about-intro { grid-template-columns: 1fr; text-align: center; }
@@ -2782,7 +2790,7 @@ body{padding-top:81px;}
               </a>
             </div>
             <div class="nm-panel" id="nmp-scribtive" role="tabpanel" aria-labelledby="nmt-scribtive" data-panel="scribtive">
-              <a class="nm-plink" href="https://scribtive.automatex.uk/">
+              <a class="nm-plink" href="https://automatex.uk/waitlist.html">
                 <span class="nm-pv"><svg viewBox="0 0 480 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
                 <defs>
                   <linearGradient id="nmS-bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#161B22"/><stop offset="1" stop-color="#0D1117"/></linearGradient>
@@ -2866,7 +2874,7 @@ body{padding-top:81px;}
                 <span class="nm-pc">
                   <span class="nm-flabel">Scribtive&reg;</span>
                   <span class="nm-ftitle">PACE assurance, drafted for you</span>
-                  <span class="nm-fdesc">Our signature SaaS for rail PACE assurance deliverables, from Form G to CR-T. Sign up for a demo.</span>
+                  <span class="nm-fdesc">Our signature SaaS for rail PACE assurance deliverables, from Form G to CR-T. Join the waitlist.</span>
                   <span class="nm-fcta">See Scribtive <span class="arr" aria-hidden="true">&rarr;</span></span>
                 </span>
               </a>
@@ -2993,7 +3001,7 @@ body{padding-top:81px;}
       <a href="scorecard.html" onclick="this.closest('.mobile-menu').classList.remove('open')">Free AI Readiness Assessment</a>
       <a href="bootcamp.html" onclick="this.closest('.mobile-menu').classList.remove('open')">AutomateX Bootcamp</a>
       <a href="ai-in-action.html" onclick="this.closest('.mobile-menu').classList.remove('open')">Production-grade custom AI</a>
-      <a href="https://scribtive.automatex.uk/" onclick="this.closest('.mobile-menu').classList.remove('open')">Scribtive&reg; OS</a>
+      <a href="https://automatex.uk/waitlist.html" onclick="this.closest('.mobile-menu').classList.remove('open')">Scribtive&reg; OS</a>
       <a href="https://instatrace.automatex.uk/" onclick="this.closest('.mobile-menu').classList.remove('open')">InstaTrace</a>
     </div>
   </div>
@@ -3025,7 +3033,7 @@ body{padding-top:81px;}
             <div class="pace-feature-dot"></div>
             <div>
               <h4>PACE deliverable generation and assurance.</h4>
-              <p>Generate and assure PACE assurance documentation (e.g. Form A/B/G/H, CR-T, ITP or customised deliverables) with confidence and traceability. Documents that significantly improve approval rate and reduce administrative burden without added overhead.</p>
+              <p>Generate and assure PACE assurance documentation (e.g. Form A/B/G/H, CR-T, ITP or customised deliverables) with confidence and traceability. Documents that reduce administrative burden without added overhead.</p>
             </div>
           </div>
           <div class="pace-feature">
@@ -3045,38 +3053,6 @@ body{padding-top:81px;}
         </div>
       </div>
       <div class="pace-visual">
-        <!-- Timeline -->
-        <div class="pace-timeline">
-          <div class="pace-tl-item pace-tl-done">
-            <div class="pace-tl-marker"></div>
-            <div class="pace-tl-content">
-              <div class="pace-tl-label">Q1 2026</div>
-              <div class="pace-tl-text">Alpha testing with early adopters</div>
-            </div>
-          </div>
-          <div class="pace-tl-item pace-tl-done">
-            <div class="pace-tl-marker"></div>
-            <div class="pace-tl-content">
-              <div class="pace-tl-label">Q2 2026</div>
-              <div class="pace-tl-text">Beta launch &amp; public waitlist access</div>
-            </div>
-          </div>
-          <div class="pace-tl-item pace-tl-current">
-            <div class="pace-tl-marker"></div>
-            <div class="pace-tl-content">
-              <div class="pace-tl-label">Q3 2026 &middot; You are here</div>
-              <div class="pace-tl-text">Pilot deployments with waitlist participants</div>
-            </div>
-          </div>
-          <div class="pace-tl-item">
-            <div class="pace-tl-marker"></div>
-            <div class="pace-tl-content">
-              <div class="pace-tl-label">Q4 2026</div>
-              <div class="pace-tl-text">Go to market</div>
-            </div>
-          </div>
-        </div>
-
         <!-- What you get -->
         <div class="pace-perks">
           <h4>Join the waitlist and get:</h4>
@@ -3224,7 +3200,7 @@ function renderJoinedState(btn, animate) {
         <ul>
           <li><a href="bootcamp.html">Find your X</a></li>
           <li><a href="bootcamp.html">Where to start</a></li>
-          <li><a href="https://scribtive.automatex.uk/">Scribtive&reg; OS</a></li>
+          <li><a href="https://automatex.uk/waitlist.html">Scribtive&reg; OS</a></li>
           <li><a href="https://instatrace.automatex.uk/">InstaTrace</a></li>
         </ul>
       </div>
